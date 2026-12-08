@@ -1,54 +1,85 @@
-# Hansen Lin
+# Hi 👋! I am Hansen (Hanzheng Lin)
 
-Statistics and economics training turned into decisions that can be defended.
+- 🎓 **Statistics & Economics** student at **UBC** (B.A. + M.Mgt. Dual Degree, exp. Dec 2027) — cumulative avg **75.4%**
+- 💻 **Toolkit**: R, Stata, Python, Java, SQL, C/C++, LaTeX — reproducible analysis pipelines from raw data to results
+- 🧪 Recent work: designed experiments (RCBD), causal inference (DiD), and statistical tools for exam strategy
+- 📚 Building a **three-layer public knowledge base**: working methods → agent conventions → research evidence
+- ⚖️ **Paralegal intern** (2019–2026): digitized 3,000+ case files, cut retrieval time 15 min → 3 min
 
-I work on causal questions, measurement problems, and methods that survive across projects.
+---
 
-## Selected work
+## 🛠️ Languages & Tools
 
-**[Difference-in-differences: Old Age Security and labour supply](https://github.com/hansenlin05/econ490_project)**
+[![Core](https://skillicons.dev/icons?i=r,python,java,git,sql,c,cpp,latex&perline=8&theme=dark)](https://skillicons.dev)
 
-Did extending OAS eligibility at age 65 change labour-force participation? I built a DiD design in R with 4 logistic models and progressive controls. The cleaned sample held 31,804 records drawn from 980k Census PUMF rows.
+**Also**: Stata, JavaScript/TypeScript, HTML/CSS, Markdown, Google Workspace, Microsoft Office
 
-**[k-NN classification from body measurements](https://github.com/hansenlin05/body-measurement-gender-classification)**
+---
 
-Can 25 anthropometric measurements predict biological sex? A 3-person team tuned k=3 through 5-fold cross-validation. The model reached 91.3% CV accuracy and 92.1% holdout accuracy on 507 records.
+## 📊 Academic Highlights
 
-**[general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge)**
+| Area | Detail |
+|---|---|
+| **Program** | Combined Major in Statistics & Economics, Sauder School of Business |
+| **Cumulative Average** | 75.4% (112 credits earned) |
+| **Top Coursework** | Finding Relationships in Data (93% / class 73%), Writing & Research (93% / 78%), Statistical Inference (79%), Causal Methods (70%) |
+| **Current Courses (CIP)** | Design of Experiments (STAT 404), Statistical Learning (STAT 406), Applied Economics Seminar (ECON 490), Computational Macro (ECON 408) |
 
-What survives across projects? A public, source-neutral store of working methods, research findings, and collaboration conventions, organised by the problem each one solves.
+---
 
-## Now
+## 📦 Featured Projects
 
-Finishing fall coursework with ECON 490 complete. FRM Part I passed in November 2026. Looking for analyst roles in 2027.
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| **[mcq-pattern-detector](https://github.com/hansenlin05/mcq-pattern-detector)** | Statistical checks on past multiple-choice papers for answer clues that beat blind guessing; two-layer evidence labels (confirmed / possible / thin / none). | Python, statistics | 🔄 Active |
+| **[usb-charging-rate-rcbd](https://github.com/hansenlin05/usb-charging-rate-rcbd)** | Randomised complete block experiment: 8 devices × 4 charger/cable treatments; 140 W charger effect +0.47 pp/min, 95% CI [0.22, 0.72]. | R, RCBD | ✅ Complete |
+| **[econ490_project](https://github.com/hansenlin05/econ490_project)** | DiD causal inference: OAS eligibility at age 65 and labour supply; 31,804-record sample drawn from 980k Census PUMF. | Stata, R | ✅ Complete |
+| **[body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification)** | k-NN classification of biological sex from 25 anthropometric measurements (n=507). 91.3% CV / 92.1% holdout accuracy. | R, tidymodels | ✅ Complete |
+| **[general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge)** | Methods & checklists organised by the problem they solve, not by where they came from. | Markdown | 🔄 Active |
+| **[agent-shared-knowledge](https://github.com/hansenlin05/agent-shared-knowledge)** | Working conventions for AI-assisted work: writing rules, audit methodology, pitfalls already paid for once. | Markdown | 🔄 Active |
 
-<details>
-<summary>Background</summary>
+*Evidence trail for the knowledge work lives in [web-research](https://github.com/hansenlin05/web-research) — research findings with sources, access dates, and credibility tiers.*
 
-Combined major in Statistics and Economics, Sauder School of Business, UBC. Coursework includes Finding Relationships in Data, Writing and Research, Statistical Inference, and Causal Methods.
+---
 
-Paralegal intern from 2019 to 2026. Digitised more than 3,000 case files, cut retrieval time from 15 minutes to 3, and built a case-tracking template still in use.
+## 🧪 Research & Analysis Experience
 
-FRM Part I, GARP, passed November 2026. ILO International Training Centre masterclass on Artificial Intelligence. Datawhale prompt engineering. Project Management Essentials Certified.
+- **RCBD USB Charging Experiment** (2026) — Personal experiment: 8 devices × 4 treatments, randomised order, station swap at midpoint; charger power effect +0.47 pp/min (p < 0.001), cable effect within high-draw devices not detected.
+- **DiD Analysis: Old Age Security & Labour Supply** (2025) — Estimated OAS eligibility effect at age 65 on labour-force participation using DiD in R; 4 logistic models with progressive controls; cleaned 31,804-record sample from 980k Census PUMF.
+- **k-NN Body Measurement Classification** (2024) — 3-person team; built/tuned k-NN in R (k=3 via 5-fold CV); 91.3% CV accuracy, 92.1% holdout on 507 records.
+- **Paralegal Intern** (2019–2026, Jiangsu Linruoxun Law Firm) — Digitized & indexed 3,000+ handwritten records; audited 300+ case files against court requirements; standardized case-tracking template.
 
-Mandarin native. English fluent. Cantonese and Spanish at intermediate level.
+---
 
-</details>
+## 📜 Certifications
 
-<details>
-<summary>Tools</summary>
+- ILO International Training Centre: Masterclass on Artificial Intelligence
+- Datawhale: Prompt Engineering Skill
+- Management & Strategy Institute: Project Management Essentials Certified
 
-R, Stata, Python, Java, SQL, C, C++, LaTeX. Also JavaScript, TypeScript, HTML, CSS, Markdown, Google Workspace, and Microsoft Office.
+---
 
-</details>
+## 🌍 Languages
 
-<details>
-<summary>Contact</summary>
+English (Native) · Mandarin (Native) · Cantonese (Intermediate) · Spanish (Intermediate)
 
-[LinkedIn profile](https://www.linkedin.com/in/hansenlin05)
+---
 
-[Email hansenlin05@outlook.com](mailto:hansenlin05@outlook.com)
+## 🔍 Now
 
-[GitHub profile](https://github.com/hansenlin05)
+- Building **mcq-pattern-detector** and **reusable-scripts**: statistical tools for exam strategy
+- Completing STAT 404 (Design of Experiments) & STAT 406 (Statistical Learning)
+- Advancing the three-layer knowledge base (methods → agent conventions → evidence)
+- Targeting **Data Analyst / Financial Analyst** roles for 2027
 
-</details>
+---
+
+## 📫 Contact
+
+- **GitHub**: https://github.com/hansenlin05
+- **LinkedIn**: https://www.linkedin.com/in/hansenlin05
+- **Email**: hansenlin05@outlook.com
+
+---
+
+*Details live in the repositories. Pinned repos above represent the strongest evidence; course assignments and tutorial clones are archived or private.*
