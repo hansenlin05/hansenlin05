@@ -43,7 +43,7 @@ Paralegal intern from 2019 to 2026. Digitised more than 3,000 case files, cut re
 
 FRM Part I, GARP, passed November 2026. ILO International Training Centre masterclass on Artificial Intelligence. Datawhale prompt engineering. Project Management Essentials Certified.
 
-Mandarin native. English fluent. Cantonese and Spanish at intermediate level.
+Mandarin native. English native. Cantonese and Spanish at intermediate level.
 
 </details>
 
