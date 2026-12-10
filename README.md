@@ -20,7 +20,11 @@ Did extending OAS eligibility at age 65 change labour-force participation? I bui
 
 **[body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification)**
 
-Can 25 anthropometric measurements predict biological sex? A 3-person team tuned k=3 through 5-fold cross-validation. The model reached 91.3% CV accuracy and 92.1% holdout accuracy on 507 records. The repository is being rebuilt so the analysis reruns from the public dataset without a local setup.
+Can body measurements predict biological sex? A k-NN classifier on 507 records reaches 91.6% cross-validation accuracy at k=3 and 91.3% on a held-out set. The first version reported 92.1% because the final model was fitted on the test rows; the rebuilt pipeline fits on training data only and reports the lower, defensible figure.
+
+**[iclicker-poll-exporter](https://github.com/hansenlin05/iclicker-poll-exporter)**
+
+What did the class actually get wrong? This tool exports a course's full iClicker poll history, question images, correct answers, and class-wide distributions, then turns the images into a searchable question bank with local OCR. No paid API and no cloud service.
 
 **[general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge)**
 
@@ -28,15 +32,15 @@ What survives across projects? A public, source-neutral store of methods and che
 
 ## Archive
 
-[CalendarNotebook](https://github.com/hansenlin05/CalendarNotebook) is a Java desktop calendar and notebook application from an earlier course, kept for reference.
+[CalendarNotebook](https://github.com/hansenlin05/CalendarNotebook) is a Java desktop calendar and notebook application from an earlier course, kept for reference. The 23-test suite still runs; it is archived because the problem it solves is no longer mine, not because the code failed.
 
 ## Knowledge system
 
-Working methods live in [general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge). Collaboration conventions live in [agent-shared-knowledge](https://github.com/hansenlin05/agent-shared-knowledge). Research findings with sources, access dates, and credibility tiers live in [web-research](https://github.com/hansenlin05/web-research). Three stores share one idea: knowledge is organised by the problem it solves.
+Working methods live in [general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge). Collaboration conventions live in [agent-shared-knowledge](https://github.com/hansenlin05/agent-shared-knowledge). Research findings with sources, access dates, and credibility tiers live in [web-research](https://github.com/hansenlin05/web-research). Runnable versions of the same methods live in [reusable-scripts](https://github.com/hansenlin05/reusable-scripts). Four stores share one idea: knowledge is organised by the problem it solves, not by the project it came from.
 
 ## Now
 
-Rebuilding [body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification) so it reruns end to end from the public dataset. Completing STAT 404 and STAT 406. Looking for analyst roles in 2027.
+Rebuilt [body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification) so it reruns end to end from the public dataset: two commands, a fixed seed, and an honest holdout figure. Completing STAT 404 and STAT 406. Looking for analyst roles in 2027.
 
 <details>
 <summary>Background</summary>
