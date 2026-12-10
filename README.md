@@ -20,11 +20,15 @@ Did extending OAS eligibility at age 65 change labour-force participation? I bui
 
 **[body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification)**
 
-Can 25 anthropometric measurements predict biological sex? A 3-person team tuned k=3 through 5-fold cross-validation. The model reached 91.3% CV accuracy and 92.1% holdout accuracy on 507 records.
+Can 25 anthropometric measurements predict biological sex? A 3-person team tuned k=3 through 5-fold cross-validation. The model reached 91.3% CV accuracy and 92.1% holdout accuracy on 507 records. The repository is being rebuilt so the analysis reruns from the public dataset without a local setup.
 
 **[general-reusable-knowledge](https://github.com/hansenlin05/general-reusable-knowledge)**
 
 What survives across projects? A public, source-neutral store of methods and checklists, organised by the problem each one solves rather than by where it came from.
+
+## Archive
+
+[CalendarNotebook](https://github.com/hansenlin05/CalendarNotebook) is a Java desktop calendar and notebook application from an earlier course, kept for reference.
 
 ## Knowledge system
 
@@ -32,7 +36,7 @@ Working methods live in [general-reusable-knowledge](https://github.com/hansenli
 
 ## Now
 
-Building [mcq-pattern-detector](https://github.com/hansenlin05/mcq-pattern-detector) and [reusable-scripts](https://github.com/hansenlin05/reusable-scripts) as statistical tools for exam strategy. Completing STAT 404 and STAT 406. Looking for analyst roles in 2027.
+Rebuilding [body-measurement-gender-classification](https://github.com/hansenlin05/body-measurement-gender-classification) so it reruns end to end from the public dataset. Completing STAT 404 and STAT 406. Looking for analyst roles in 2027.
 
 <details>
 <summary>Background</summary>
