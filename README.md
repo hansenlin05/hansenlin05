@@ -1,8 +1,11 @@
-# Hansen Lin
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/hansen-lin-wordmark-dark.svg">
+<img src="assets/hansen-lin-wordmark-light.svg" alt="Hansen Lin">
+</picture>
 
 Statistics and economics training turned into decisions that can be defended.
 
-I work on causal questions, measurement problems, and methods that survive across projects.
+One result is [a rebuilt classifier](https://github.com/hansenlin05/body-measurement-gender-classification) that reruns from a public dataset in two commands and reports 91.6% cross-validation accuracy plus 91.3% on a held-out set. My work centres on causal questions, measurement problems, and methods that survive across projects.
 
 ## Selected work
 
